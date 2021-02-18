@@ -1,7 +1,7 @@
 ## Présentation du projet
 To-do List App est une application simple de création et de gestion de Todolist sur ordinateur, par le biais d'un navigateur internet. Elle prend en charge la création, la modification et la suppression des tâches à effectuer dans la journée, sans nécessité d'enregistrement de l'utilisateur ni téléchargement supplémentaire.
 
-# ## Documentation technique
+## Documentation technique
 L'application utilise l'architecture MVC qui est composée de trois types de modules avec des responsabilités différentes:
 
 Le Modèle (Model): contient les données de l'application, celles entrées par l'utilisateur et peux les manipuler. Il communique seulement avec le contrôleur. Il gère la création, lecture, mise à jour et la suppression des données.
@@ -10,13 +10,13 @@ La Vue (View): représente la partie visible de l'interface graphique. La vue se
 
 Le Contrôleur (Controller): Il interprète la demande de l'utilisateur en se servant des services qu'offre le modèle. Le contrôleur fournira ensuite les données à la Vue qui les présentera à l'utilisateur.
 
-# ## **Architecture du code**
+## **Architecture du code**
 
-## ### index.html
+### index.html
 Entrée de l'application.
-## ### index.css
+### index.css
 Styles pour l'application.
-## ### model.js
+### model.js
 ### Class Model: pour créer une nouvelle instance Model
 ### Méthode create: nouveau modèle de tâche (todo)
 ### Méthode read: trouve un modèle dans le storage et le retourne
