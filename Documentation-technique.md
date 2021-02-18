@@ -68,16 +68,16 @@ itemEditCancel
 * Méthode _updateCount: mise à jour du nombre de tâches dans le storage
 * Méthode _filter: filtre les tâches dans le storage soit actives /complétées
 ### app.js
-initialise l'application et instancie les objets
+Initialise l'application et instancie les objets
 Class Todo: initialisation du programme et instanciation des objets nécessaires
-function setView(): correspond au chargement de la page/vue
+function setView(): correspond au chargement de la page/vue.
 ### helper.js
-méthode et fonction utiles pour interagir avec le DOM (alternative à JQuery)
+Méthode et fonction utiles pour interagir avec le DOM (alternative à JQuery)
 function qs(): querySelector - cible le premier élément html donné en paramètre sous forme de sélecteur CSS
 function qsa(): querySelectorAll - cible tous les éléments du DOM ayant le sélecteur CSS passé en paramètre
 function: $on() - ajoutera un écouteur d'évènement
 function: $delegate() - pose des écouteurs d'événement non pas sur un ancêtre de l'élément HTML ciblé dans le DOM.
-function: $parent - récupère l’élément html parent d'un enfant du DOM
+function: $parent - récupère l’élément html parent d'un enfant du DOM.
 ### store.js
 Gère les données et le stockage dans le storage
 * Class Store: pour instancier Store
@@ -87,7 +87,7 @@ Gère les données et le stockage dans le storage
 * Méthode remove: supprime une tâche du storage
 * Méthode drop: remise à zéro des données dans le storage
 ### template.js
-le HTML d'une tâche todo
+Le HTML d'une tâche todo
 Class Template: le template par défaut d'une tâche (todo)
 Méthode show: insère les donnée de la tâche dans le template
 Méthode itemCounter: compte les nouvelles tâches (todo)
