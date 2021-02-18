@@ -52,21 +52,21 @@ itemEditCancel
 ### elementComplete: affiche une tâche complété
 ### editItem: montre une tâche qui est modifié editItemDone: montrera une tâche qui a été modifiée
 ## ### controller.js
-### Class Controller: pour créer une instance de Controller
-### Méthode setView: charge la Vue
-### Méthode showAll: montre toutes les tpaches
-### Méthode showActive: montre les tâches actives
-### Méthode showCompleted: montre les tâches complétées
-### Méthode addItem: créer une nouvelle tâche
-### Méthode editItem: modifier une tâche
-### Méthode editItemSave: enregistrer une tâche après édition
-### Méthode editItemCancel: annulation de modification d'une tâche
-### Méthode removeItem: supprime une tâche
-### Méthode removeCompletedItems: supprime les tâches complétées
-### Méthode toggleComplete: bascule sur les tâches complétés ou non
-### Méthode toggleAll: bascule toutes les tâches sélectionnées ou non
-### Méthode _updateCount: mise à jour du nombre de tâches dans le storage
-### Méthode _filter: filtre les tâches dans le storage soit actives /complétées
+* ### Class Controller: pour créer une instance de Controller
+* ### Méthode setView: charge la Vue
+* ### Méthode showAll: montre toutes les tpaches
+* ### Méthode showActive: montre les tâches actives
+* ### Méthode showCompleted: montre les tâches complétées
+* ### Méthode addItem: créer une nouvelle tâche
+* ### Méthode editItem: modifier une tâche
+* ### Méthode editItemSave: enregistrer une tâche après édition
+* ### Méthode editItemCancel: annulation de modification d'une tâche
+* ### Méthode removeItem: supprime une tâche
+* ### Méthode removeCompletedItems: supprime les tâches complétées
+* ### Méthode toggleComplete: bascule sur les tâches complétés ou non
+* ### Méthode toggleAll: bascule toutes les tâches sélectionnées ou non
+* ## Méthode _updateCount: mise à jour du nombre de tâches dans le storage
+* ### Méthode _filter: filtre les tâches dans le storage soit actives /complétées
 ## ### app.js
 initialise l'application et instancie les objets
 Class Todo: initialisation du programme et instanciation des objets nécessaires
