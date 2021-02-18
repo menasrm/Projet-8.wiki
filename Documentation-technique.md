@@ -1,4 +1,7 @@
+# ## Présentation du projet
+To-do List App est une application simple de création et de gestion de Todolist sur ordinateur, par le biais d'un navigateur internet. Elle prend en charge la création, la modification et la suppression des tâches à effectuer dans la journée, sans nécessité d'enregistrement de l'utilisateur ni téléchargement supplémentaire.
 
+# ## Documentation technique
 L'application utilise l'architecture MVC qui est composée de trois types de modules avec des responsabilités différentes:
 
 Le Modèle (Model): contient les données de l'application, celles entrées par l'utilisateur et peux les manipuler. Il communique seulement avec le contrôleur. Il gère la création, lecture, mise à jour et la suppression des données.
@@ -7,30 +10,30 @@ La Vue (View): représente la partie visible de l'interface graphique. La vue se
 
 Le Contrôleur (Controller): Il interprète la demande de l'utilisateur en se servant des services qu'offre le modèle. Le contrôleur fournira ensuite les données à la Vue qui les présentera à l'utilisateur.
 
-## **Architecture du code**
+# ## **Architecture du code**
 
-### index.html
+## ### index.html
 Entrée de l'application.
-### index.css
+## ### index.css
 Styles pour l'application.
-### model.js
-Class Model: pour créer une nouvelle instance Model
-Méthode create: nouveau modèle de tâche (todo)
-Méthode read: trouve un modèle dans le storage et le retourne
-Méthode update: mets à jour le Modèle
-Méthode remove: supprime le Modèle du storage
-Méthode removeAll: supprime tous les modèles du storage
-Méthode getCount: compte toutes les tâches (todo)
-### view.js
-Class View: pour créer une nouvelle instance View
-Méthode _removeItem: supprime une tâche (todo)
-Méthode _clearCompletedButton: visibilité du bouton "clear completed"
-Méthode _setFilter: filtre l'état en "active" ou "completed"
-Méthode _elementComplete: État de la tâche (todo) soit complété ou active
-Méthode _editItem: affichage lors de l'édition d'une tâche (todo)
-Méthode _editItemDone: affichage après édition
-Méthode _itemId: Id de la tâche (todo)
-Méthode bind: lie les différents événements du Controller
+## ### model.js
+### Class Model: pour créer une nouvelle instance Model
+### Méthode create: nouveau modèle de tâche (todo)
+### Méthode read: trouve un modèle dans le storage et le retourne
+### Méthode update: mets à jour le Modèle
+### Méthode remove: supprime le Modèle du storage
+### Méthode removeAll: supprime tous les modèles du storage
+### Méthode getCount: compte toutes les tâches (todo)
+## ### view.js
+### ## Class View: pour créer une nouvelle instance View
+### Méthode _removeItem: supprime une tâche (todo)
+### Méthode _clearCompletedButton: visibilité du bouton "clear completed"
+### Méthode _setFilter: filtre l'état en "active" ou "completed"
+### Méthode _elementComplete: État de la tâche (todo) soit complété ou active
+### Méthode _editItem: affichage lors de l'édition d'une tâche (todo)
+### Méthode _editItemDone: affichage après édition
+### Méthode _itemId: Id de la tâche (todo)
+### Méthode bind: lie les différents événements du Controller
 newTodo
 removeCompleted
 toggleAll
@@ -39,32 +42,32 @@ itemRemove
 itemToggle
 itemEditDone
 itemEditCancel
-Méthode render: retourner plusieurs fonctions
-showEntries: montre toutes les entrées
-updateElementCount: met à jour le nombre de tâches
-clearCompletedButton: affiche ou non le bouton clear Completed
-contentBlockVisibility: affiche ou non le footer avec les boutons
-toggleAll: sélectionne toutes les tâches (todos)
-setFilter: filtre l'affichage des tâches (todos) clearNewTodo: efface les nouvelles tâches
-elementComplete: affiche une tâche complété
-editItem: montre une tâche qui est modifié editItemDone: montrera une tâche qui a été modifiée
-### controller.js
-Class Controller: pour créer une instance de Controller
-Méthode setView: charge la Vue
-Méthode showAll: montre toutes les tpaches
-Méthode showActive: montre les tâches actives
-Méthode showCompleted: montre les tâches complétées
-Méthode addItem: créer une nouvelle tâche
-Méthode editItem: modifier une tâche
-Méthode editItemSave: enregistrer une tâche après édition
-Méthode editItemCancel: annulation de modification d'une tâche
-Méthode removeItem: supprime une tâche
-Méthode removeCompletedItems: supprime les tâches complétées
-Méthode toggleComplete: bascule sur les tâches complétés ou non
-Méthode toggleAll: bascule toutes les tâches sélectionnées ou non
-Méthode _updateCount: mise à jour du nombre de tâches dans le storage
-Méthode _filter: filtre les tâches dans le storage soit actives /complétées
-### app.js
+### Méthode render: retourner plusieurs fonctions
+### showEntries: montre toutes les entrées
+### updateElementCount: met à jour le nombre de tâches
+### clearCompletedButton: affiche ou non le bouton clear Completed
+### contentBlockVisibility: affiche ou non le footer avec les boutons
+### toggleAll: sélectionne toutes les tâches (todos)
+### setFilter: filtre l'affichage des tâches (todos) clearNewTodo: efface les nouvelles tâches
+### elementComplete: affiche une tâche complété
+### editItem: montre une tâche qui est modifié editItemDone: montrera une tâche qui a été modifiée
+## ### controller.js
+### Class Controller: pour créer une instance de Controller
+### Méthode setView: charge la Vue
+### Méthode showAll: montre toutes les tpaches
+### Méthode showActive: montre les tâches actives
+### Méthode showCompleted: montre les tâches complétées
+### Méthode addItem: créer une nouvelle tâche
+### Méthode editItem: modifier une tâche
+### Méthode editItemSave: enregistrer une tâche après édition
+### Méthode editItemCancel: annulation de modification d'une tâche
+### Méthode removeItem: supprime une tâche
+### Méthode removeCompletedItems: supprime les tâches complétées
+### Méthode toggleComplete: bascule sur les tâches complétés ou non
+### Méthode toggleAll: bascule toutes les tâches sélectionnées ou non
+### Méthode _updateCount: mise à jour du nombre de tâches dans le storage
+### Méthode _filter: filtre les tâches dans le storage soit actives /complétées
+## ### app.js
 initialise l'application et instancie les objets
 Class Todo: initialisation du programme et instanciation des objets nécessaires
 function setView(): correspond au chargement de la page/vue
