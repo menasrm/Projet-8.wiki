@@ -17,23 +17,23 @@ Entrée de l'application.
 ### index.css
 Styles pour l'application.
 ### model.js
-### Class Model: pour créer une nouvelle instance Model
-### Méthode create: nouveau modèle de tâche (todo)
-### Méthode read: trouve un modèle dans le storage et le retourne
-### Méthode update: mets à jour le Modèle
-### Méthode remove: supprime le Modèle du storage
-### Méthode removeAll: supprime tous les modèles du storage
-### Méthode getCount: compte toutes les tâches (todo)
-## ### view.js
-### ## Class View: pour créer une nouvelle instance View
-### Méthode _removeItem: supprime une tâche (todo)
-### Méthode _clearCompletedButton: visibilité du bouton "clear completed"
-### Méthode _setFilter: filtre l'état en "active" ou "completed"
-### Méthode _elementComplete: État de la tâche (todo) soit complété ou active
-### Méthode _editItem: affichage lors de l'édition d'une tâche (todo)
-### Méthode _editItemDone: affichage après édition
-### Méthode _itemId: Id de la tâche (todo)
-### Méthode bind: lie les différents événements du Controller
+* ### Class Model: pour créer une nouvelle instance Model
+* ### Méthode create: nouveau modèle de tâche (todo)
+* ### Méthode read: trouve un modèle dans le storage et le retourne
+* ### Méthode update: mets à jour le Modèle
+* ### Méthode remove: supprime le Modèle du storage
+* ### Méthode removeAll: supprime tous les modèles du storage
+* ### Méthode getCount: compte toutes les tâches (todo)
+* ## ### view.js
+* ### ## Class View: pour créer une nouvelle instance View
+* ### Méthode _removeItem: supprime une tâche (todo)
+* ### Méthode _clearCompletedButton: visibilité du bouton "clear completed"
+* ### Méthode _setFilter: filtre l'état en "active" ou "completed"
+* ### Méthode _elementComplete: État de la tâche (todo) soit complété ou active
+* ### Méthode _editItem: affichage lors de l'édition d'une tâche (todo)
+* ### Méthode _editItemDone: affichage après édition
+* ### Méthode _itemId: Id de la tâche (todo)
+* ### Méthode bind: lie les différents événements du Controller
 newTodo
 removeCompleted
 toggleAll
@@ -42,15 +42,15 @@ itemRemove
 itemToggle
 itemEditDone
 itemEditCancel
-### Méthode render: retourner plusieurs fonctions
-### showEntries: montre toutes les entrées
-### updateElementCount: met à jour le nombre de tâches
-### clearCompletedButton: affiche ou non le bouton clear Completed
-### contentBlockVisibility: affiche ou non le footer avec les boutons
-### toggleAll: sélectionne toutes les tâches (todos)
-### setFilter: filtre l'affichage des tâches (todos) clearNewTodo: efface les nouvelles tâches
-### elementComplete: affiche une tâche complété
-### editItem: montre une tâche qui est modifié editItemDone: montrera une tâche qui a été modifiée
+* ### Méthode render: retourner plusieurs fonctions
+* ### showEntries: montre toutes les entrées
+* ### updateElementCount: met à jour le nombre de tâches
+* ### clearCompletedButton: affiche ou non le bouton clear Completed
+* ### contentBlockVisibility: affiche ou non le footer avec les boutons
+* ### toggleAll: sélectionne toutes les tâches (todos)
+* ### setFilter: filtre l'affichage des tâches (todos) clearNewTodo: efface les nouvelles tâches
+* ### elementComplete: affiche une tâche complété
+* ### editItem: montre une tâche qui est modifié editItemDone: montrera une tâche qui a été modifiée
 ## ### controller.js
 * ### Class Controller: pour créer une instance de Controller
 * ### Méthode setView: charge la Vue
@@ -79,13 +79,13 @@ function: $on() - ajoutera un écouteur d'évènement
 function: $delegate() - pose des écouteurs d'événement non pas sur un ancêtre de l'élément HTML ciblé dans le DOM.
 function: $parent - récupère l’élément html parent d'un enfant du DOM
 ### store.js
-gère les données et le stockage dans le storage
-Class Store: pour instancier Store
-Méthode find: trouver une tâche dans le storage
-Méthode findAll: trouver toutes les tâches dans storage
-Méthode save: enregistrer une nouvelle tâche dans le storage
-Méthode remove: supprime une tâche du storage
-Méthode drop: remise à zéro des données dans le storage
+Gère les données et le stockage dans le storage
+* Class Store: pour instancier Store
+* Méthode find: trouver une tâche dans le storage
+* Méthode findAll: trouver toutes les tâches dans storage
+* Méthode save: enregistrer une nouvelle tâche dans le storage
+* Méthode remove: supprime une tâche du storage
+* Méthode drop: remise à zéro des données dans le storage
 ### template.js
 le HTML d'une tâche todo
 Class Template: le template par défaut d'une tâche (todo)
