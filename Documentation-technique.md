@@ -24,7 +24,7 @@ Styles pour l'application.
 * Méthode remove: supprime le Modèle du storage
 * Méthode removeAll: supprime tous les modèles du storage
 * Méthode getCount: compte toutes les tâches (todo)
-* ### view.js
+### view.js
 * Class View: pour créer une nouvelle instance View
 * Méthode _removeItem: supprime une tâche (todo)
 * Méthode _clearCompletedButton: visibilité du bouton "clear completed"
